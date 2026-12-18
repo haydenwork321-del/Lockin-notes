@@ -27,8 +27,10 @@ A cosy autumn study desk in your browser: a focus timer, a cork pin board for to
   - **Undo and next week:** the last change can be undone. Unfinished items carry over to the new week, and **Repeat last week** copies the previous week's plan.
 - **❓ Questions (swipe left or →):** questions to ask the teacher, tagged with who they're for. Tick one off once asked and write down the answer.
 - **Upcoming events (flip button or `F`):** the back of the board. Add exams and deadlines, mark the important ones with a ★, and choose how early to be reminded.
-- **Calendar:** open the 📅 button on the events side. Days with events get dots, and clicking a day filters the list.
+- **Small calendar:** open the 📅 button on the events side. Days with events get dots, and clicking a day filters the list.
+- **Big calendar (`C`):** a full-size month view, like a wall planner. Click any day to add an event, click an event to edit or delete it, and drag an event to another day to move it. Busy days show **+n more**. Use ← / → to change month.
 - **Reminders:** events close to their date pop up as message-style notifications on the front board.
+- **Desktop notifications:** choose an alert for each event (at the time, 10 or 30 minutes, 1 hour or 1 day before). Press **🔔** in the bottom bar to allow notifications. You also get an alert when a focus session ends, and optionally when a Weekly plan task starts. Alerts only appear while the page is open in a browser tab (a background tab is fine). A closed browser can't send them, because there is no server.
 - Everything can be edited after adding with the **✎** button or a double-click.
 
 ### Look and sound
@@ -41,6 +43,7 @@ A cosy autumn study desk in your browser: a focus timer, a cork pin board for to
 | Key | What it does |
 | --- | --- |
 | `F` | Flip the board to upcoming events and back |
+| `C` | Open or close the big calendar |
 | `H` | Hide or show the board |
 | `←` / `→` | Open Weekly plan / Questions, and come back |
 | `Space` | Start or pause (in full-screen focus mode) |
